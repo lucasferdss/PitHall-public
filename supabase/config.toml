@@ -1,0 +1,18 @@
+project_id = "svglbqwkvqcwxufsoqdo"
+
+[auth]
+# Configurações de autenticação
+enable_signup = true
+site_url = "https://pithall.com"
+
+# Autenticação por email/senha
+[auth.email]
+enable_signup = true
+double_confirm_changes = false
+enable_confirmations = false
+
+# Autenticação OAuth (Google)
+[auth.external.google]
+enabled = true
+client_id = "env(GOOGLE_CLIENT_ID)"
+secret = "env(GOOGLE_CLIENT_SECRET)"

@@ -157,7 +157,7 @@ export default function InvitePage() {
             >
               {copied ? (
                 <>
-                  <Check className="w-4 h-4 text-green-500" />
+                  <Check className="w-4 h-4 text-primary" />
                   {t('invite.copied')}
                 </>
               ) : (

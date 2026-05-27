@@ -45,7 +45,7 @@ export function ChampionshipSelector({
             className={cn(
               "active:scale-[0.98] transition-all cursor-pointer",
               isActive 
-                ? "border-green-500/50 bg-green-500/10" 
+                ? "border-primary/50 bg-primary/10" 
                 : "opacity-60"
             )}
             onClick={() => onSelect(champ)}
@@ -53,17 +53,17 @@ export function ChampionshipSelector({
             <CardContent className="flex items-center gap-4 p-4">
               <div className={cn(
                 "w-12 h-12 rounded-xl flex items-center justify-center shrink-0",
-                isActive ? "bg-green-500/20" : "bg-secondary"
+                isActive ? "bg-primary/20" : "bg-secondary"
               )}>
                 <Trophy className={cn(
                   "w-6 h-6",
-                  isActive ? "text-green-500" : "text-muted-foreground"
+                  isActive ? "text-primary" : "text-muted-foreground"
                 )} />
               </div>
               <div className="flex-1 min-w-0">
                 <div className="flex items-center gap-2">
                   <p className="font-semibold truncate">{champ.title}</p>
-                  {isActive && <Check className="w-4 h-4 text-green-500 shrink-0" />}
+                  {isActive && <Check className="w-4 h-4 text-primary shrink-0" />}
                 </div>
                 <p className="text-xs text-muted-foreground">{champ.series}</p>
               </div>

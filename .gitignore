@@ -31,13 +31,8 @@ lerna-debug.log*
 # Vercel local/project metadata
 .vercel/
 
-# Supabase local state and generated sensitive files
-supabase/.branches/
-supabase/.temp/
-supabase/.env
-supabase/.env.*
-supabase/functions/.env
-supabase/functions/.env.*
+# Supabase
+supabase/
 
 # Database dumps and backups
 *.dump
